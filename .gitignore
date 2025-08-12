@@ -137,3 +137,6 @@ dist
 # Vite logs files
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
+01-fullstack-react_node/backend/node_modules
+01-fullstack-react_node/frontend/node_modules

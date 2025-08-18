@@ -1,0 +1,25 @@
+@apiUri=http://localhost:3000
+
+###
+GET {{apiUri}}/items HTTP/1.1
+### 
+POST {{apiUri}}/items HTTP/1.1
+Content-Type: application/json
+
+{
+    "content": "Item 4"
+}
+
+### 
+GET {{apiUri}}/items/3 HTTP/1.1
+
+### 
+PUT {{apiUri}}/items/3 HTTP/1.1
+Content-Type: application/json
+
+{
+    "content": "Item updated"
+}
+
+### 
+DELETE {{apiUri}}/items/2 HTTP/1.1
